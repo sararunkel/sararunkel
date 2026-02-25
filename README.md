@@ -1,4 +1,12 @@
 ## Hi there 👋
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sara-runkel/)
+
+
+I am a climate and environmental data scientist at NSF NCAR's Research Aviation Facility, where I manage atmospheric measurement datasets and develop machine learning methods for aircraft observations. I am currently finishing my M.Sc. in Creative Technology & Design for Social Impact at CU Boulder's ATLAS Institute.
+
+My work sits at the intersection of atmospheric science, data science, and environmental justice. I build tools and methods that make climate and health data more accessible, interpretable, and actionable — from interactive air quality explorers to hybrid-CNN architectures for atmospheric particle classification.
+
+Previously: research data scientist at GWU's Air, Climate & Health Lab, data science consultant and research associate at the Institute for Defense Analyses, and research assistant at the Lab for Atmospheric Physics in La Paz, Bolivia.
 
 <!--
 **sararunkel/sararunkel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
